@@ -2,7 +2,7 @@
 
 A 365-day journey developing practical Python skills through daily scripting, cybersecurity challenges, automation, and hands-on projects.
 
-## 🎯 Objectives
+## Objectives
 
 - Develop strong Python programming fundamentals.
 - Build practical cybersecurity tools.
@@ -11,7 +11,7 @@ A 365-day journey developing practical Python skills through daily scripting, cy
 - Develop problem-solving and debugging skills.
 - Build a portfolio of practical projects.
 
-## ⚔️ Methodology
+## Methodology
 
 - One Python script every day.
 - Learn by building, not just reading.
@@ -19,27 +19,21 @@ A 365-day journey developing practical Python skills through daily scripting, cy
 - Apply concepts to real-world scenarios.
 - Improve code quality through continuous practice.
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 365-days-of-cybersecurity/
 │
 ├── Day-001/
-│   ├── script.py
+│   ├── Tracker.py
 │   └── README.md
-│
-├── Day-002/
-│   ├── script.py
-│   └── README.md
-│
-└── ...
 ```
 
-## 📈 Progress
+## Progress
 
-| Day | Project | Status |
-|-----|---------|--------|
-| 001 | Coming soon | In progress |
+| Day | Project |
+|-----|------------------|
+| 001 | Personal tracker |
 
 ## Philosophy
 
